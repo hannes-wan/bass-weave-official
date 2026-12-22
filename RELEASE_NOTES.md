@@ -1,8 +1,8 @@
 **Bass Weave Community Edition is free to download and use.**
 
-Real-time audio safety and DAW host hardening for the Bass Weave bassline instrument in VST3, Audio Unit, and standalone.
+Bass Weave 0.1.3: Refined studio finishes, hosted tone stability & UI polish.
 
-- Hardened Bass Weave real-time bassline rendering, attack/accent articulation, and VST3 and Audio Unit host editor attach/detach lifecycles against audio-thread locks or panics.
-- Upgraded MIDI and WAV export plus preset file loading to bounded atomic regular-file IO with safer native dialogs across Windows, macOS, and Linux.
+- Improved electric bass tone consistency, real-time playback responsiveness, and unified licensing and VST3 plugin handling.
+- Refined pointer-following hover guidance and responsive compact window layouts across all supported languages.
 
 For features and platform downloads, see the official [Bass Weave product page](https://hannes-software.com/bass-weave/).
