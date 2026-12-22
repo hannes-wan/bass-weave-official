@@ -196,6 +196,14 @@ Want gritty vintage bass amp saturation or cabinet coloration in standalone mode
 
 <div id="downloads"></div>
 
+<!-- HANNES_STUDIO_HERO_START -->
+### Write a bass line around your chords
+
+[![Attack and note length](https://images.hannes-software.com/assets/bass-weave/screenshots/performance-89275418e8.webp)](https://hannes-software.com/bass-weave/?utm_source=github&utm_medium=readme&utm_campaign=bass-weave-hero#media-samples)
+
+[Listen to examples](https://hannes-software.com/bass-weave/?utm_source=github&utm_medium=readme&utm_campaign=bass-weave-hero#media-samples)
+<!-- HANNES_STUDIO_HERO_END -->
+
 ## Download Bass Weave 0.1.2
 
 Bass Weave Community Edition is free to download and use.
