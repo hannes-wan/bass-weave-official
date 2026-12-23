@@ -1,8 +1,8 @@
 **Bass Weave Community Edition is free to download and use.**
 
-Bass Weave 0.1.3: Refined studio finishes, hosted tone stability & UI polish.
+Bass Weave 0.1.4: Song Track, Chord Wheel, 8x faster bass DSP & DAW plugin fixes.
 
-- Improved electric bass tone consistency, real-time playback responsiveness, and unified licensing and VST3 plugin handling.
-- Refined pointer-following hover guidance and responsive compact window layouts across all supported languages.
+- Introduced the multi-bar Song Track timeline, Circle-of-Fifths Floating Chord Wheel, and refined Dark/Light vintage hardware finish for expressive bassline phrasing with refined attack, accents, and note length articulation.
+- Optimized real-time bass DSP CPU by up to 8x with 5 ms cubic-Hermite anti-click smoothing across seeks, scrubs, and sound changes, and fixed FL Studio VST3 unaligned loading plus Apple Silicon Logic Pro Audio Unit sizing and MIDI/WAV export workflow.
 
 For features and platform downloads, see the official [Bass Weave product page](https://hannes-software.com/bass-weave/).
