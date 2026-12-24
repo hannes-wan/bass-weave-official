@@ -13,6 +13,14 @@ Blend Neck and Bridge J-Bass pickups, dial finger release angle and fret-12 acti
 
 [Download Community Edition](https://hannes-software.com/bass-weave/download/) · [Watch demo](https://hannes-software.com/watch/bass-weave/) · [Product guide](https://hannes-software.com/bass-weave/) · [Help](https://hannes-software.com/bass-weave/help/) · [Report a bug](https://github.com/hannes-wan/bass-weave-official/issues/new?template=bug_report.yml)
 
+<!-- HANNES_STUDIO_HERO_START -->
+### Physically modeled virtual electric bass from chords
+
+[![Attack and note length](https://images.hannes-software.com/assets/bass-weave/screenshots/performance-5cdb64c6aa.webp)](https://hannes-software.com/watch/bass-weave/?utm_source=github&utm_medium=readme&utm_campaign=bass-weave-hero)
+
+[Watch the walkthrough](https://hannes-software.com/watch/bass-weave/?utm_source=github&utm_medium=readme&utm_campaign=bass-weave-hero)
+<!-- HANNES_STUDIO_HERO_END -->
+
 ## Download Bass Weave 0.1.4
 
 | Platform | Package | Use it when |
