@@ -16,7 +16,7 @@ Blend Neck and Bridge J-Bass pickups, dial finger release angle and fret-12 acti
 <!-- HANNES_STUDIO_HERO_START -->
 ### Physically modeled virtual electric bass from chords
 
-[![Attack and note length](https://images.hannes-software.com/assets/bass-weave/screenshots/performance-5cdb64c6aa.webp)](https://hannes-software.com/watch/bass-weave/?utm_source=github&utm_medium=readme&utm_campaign=bass-weave-hero)
+[![Attack and note length](https://images.hannes-software.com/assets/bass-weave/screenshots/performance-ce21493c09.webp)](https://hannes-software.com/watch/bass-weave/?utm_source=github&utm_medium=readme&utm_campaign=bass-weave-hero)
 
 [Watch the walkthrough](https://hannes-software.com/watch/bass-weave/?utm_source=github&utm_medium=readme&utm_campaign=bass-weave-hero)
 <!-- HANNES_STUDIO_HERO_END -->
